@@ -1,5 +1,7 @@
 # Open IAM Home Assistant Adapter
 
+**Language:** [Deutsch](README.de.md)
+
 ## What is Open IAM Home Assistant Adapter?
 
 The Open IAM Home Assistant Adapter is intended to become an independently
